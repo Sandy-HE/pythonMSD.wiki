@@ -11,7 +11,7 @@ By default, the main folder path for your google drive is:
 Then you find your file and give the full path, for example:  
 `/content/gdrive/My Drive/Colab Notebooks/data/termstr_all.csv`  
 Also you can use command in colab notebook to check drive directory
-4. upload your file to colab notebook as pandas Dataframe
+4. upload your file to colab notebook as pandas Dataframe  
 `import pandas as pd`  
 `path = "/content/gdrive/My Drive/..."`  
 `df = pd.read_csv(path,index_col=0)`  
