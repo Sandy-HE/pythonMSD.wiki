@@ -2,10 +2,9 @@
 ## How to load files into google colab
 This method is uploading dataset from GoogleDrive
 1. upload files from your local to google drive
-2. mount your Google Drive with your colab runtime
-***
-`from google.colab import drive`
-`drive.mount('/content/gdrive')`
+2. mount your Google Drive with your colab runtime  
+`from google.colab import drive`  
+`drive.mount('/content/gdrive')`  
 3. Find your file path in your google drive.
 By default, the main folder path for your google drive is:
 `/content/gdrive/My Drive/`
